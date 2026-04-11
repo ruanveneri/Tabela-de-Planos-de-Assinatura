@@ -1,0 +1,38 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background-color: white;
+    color: black;
+    font-family: Roboto;
+    font-size: 16px;
+}
+
+/* .container {
+    max-width: 1320px;
+    margin: 0 auto;
+    padding: 0.2rem;
+    height: 100%;
+} */
+
+.container {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 4%;
+    height: 100%;
+}
+
+.card {
+    
+    padding: 50px;
+    background: linear-gradient(-45deg,#08f5ff, #d914f4);
+    border: 2px solid;
+    border-radius: 1.7rem;
+
+}
